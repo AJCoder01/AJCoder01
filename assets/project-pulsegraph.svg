@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 324" width="100%" fill="none" role="img" aria-label="Demo Project: PulseGraph Studio">
+  <defs>
+    <clipPath id="pgClip">
+      <rect x="2" y="2" width="586" height="320" rx="20" />
+    </clipPath>
+    <linearGradient id="pgBg" x1="0" y1="0" x2="590" y2="324" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B14" />
+      <stop offset="100%" stop-color="#0C1324" />
+    </linearGradient>
+    <radialGradient id="pgGlow" cx="480" cy="220" r="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#070B14" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="pgBorder" x1="0" y1="0" x2="590" y2="324" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.48" />
+      <stop offset="100%" stop-color="#334155" stop-opacity="0.32" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, monospace; }
+    @keyframes edgeTrace {
+      0% { stroke-dashoffset: 40; }
+      100% { stroke-dashoffset: 0; }
+    }
+    .shortest-path { animation: edgeTrace 1.8s linear infinite; }
+  </style>
+
+  <g clip-path="url(#pgClip)">
+    <rect x="2" y="2" width="586" height="320" rx="20" fill="#080D1A" />
+    <rect x="2" y="2" width="586" height="320" fill="url(#pgBg)" />
+    
+    <rect x="26" y="24" width="188" height="24" rx="12" fill="#0C1B2E" stroke="#38BDF8" stroke-opacity="0.45" />
+    <text x="120" y="40" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#7DD3FC">02 // ALGORITHMIC LAB</text>
+
+    <rect x="444" y="24" width="120" height="24" rx="12" fill="#171B26" stroke="#475569" stroke-opacity="0.65" />
+    <text x="504" y="40" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#CBD5E1">DEMO PREVIEW</text>
+
+    <text x="26" y="82" class="sans" font-size="24" font-weight="800" fill="#F8FAFC">PulseGraph Studio</text>
+    <text x="26" y="106" class="sans" font-size="13" fill="#94A3B8">Interactive graph, shortest-path &amp; DP state-space visualizer</text>
+    <text x="26" y="125" class="sans" font-size="13" fill="#94A3B8">with deterministic step replay and C++20 WASM execution trace.</text>
+
+    <!-- Embedded Graph Traversal Canvas -->
+    <rect x="26" y="144" width="538" height="118" rx="12" fill="#080E1C" stroke="#1E293B" />
+    <text x="42" y="164" class="mono" font-size="9" fill="#64748B">DIJKSTRA / A* RELAXATION TRACE · O((V + E) log V)</text>
+    <text x="548" y="164" text-anchor="end" class="mono" font-size="9.5" font-weight="700" fill="#22D3EE">DIST[T] = 14</text>
+
+    <!-- Inactive Graph Edges -->
+    <line x1="82" y1="212" x2="196" y2="184" stroke="#475569" stroke-opacity="0.85" stroke-width="1.8" />
+    <line x1="196" y1="184" x2="328" y2="232" stroke="#475569" stroke-opacity="0.85" stroke-width="1.8" />
+    <line x1="196" y1="236" x2="328" y2="232" stroke="#475569" stroke-opacity="0.85" stroke-width="1.8" />
+    <line x1="328" y1="232" x2="486" y2="210" stroke="#475569" stroke-opacity="0.85" stroke-width="1.8" />
+
+    <!-- Active Shortest Path S -> B -> C -> T -->
+    <polyline points="82,212 196,236 328,186 486,210" fill="none" stroke="#22D3EE" stroke-opacity="0.95" stroke-width="2.8" stroke-dasharray="7 4" class="shortest-path" />
+
+    <!-- Graph Nodes -->
+    <circle cx="82" cy="212" r="14" fill="#0E293C" stroke="#22D3EE" stroke-width="2" />
+    <text x="82" y="216" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#F8FAFC">S:0</text>
+
+    <circle cx="196" cy="184" r="12" fill="#0F172A" stroke="#475569" stroke-width="1.5" />
+    <text x="196" y="188" text-anchor="middle" class="mono" font-size="9.5" fill="#94A3B8">A:7</text>
+
+    <circle cx="196" cy="236" r="14" fill="#0E293C" stroke="#22D3EE" stroke-width="2" />
+    <text x="196" y="240" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#67E8F9">B:4</text>
+
+    <circle cx="328" cy="186" r="14" fill="#0E293C" stroke="#38BDF8" stroke-width="2" />
+    <text x="328" y="190" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#7DD3FC">C:9</text>
+
+    <circle cx="328" cy="232" r="12" fill="#0F172A" stroke="#475569" stroke-width="1.5" />
+    <text x="328" y="236" text-anchor="middle" class="mono" font-size="9.5" fill="#94A3B8">D:12</text>
+
+    <circle cx="486" cy="210" r="15" fill="#092E26" stroke="#10B981" stroke-width="2.2" />
+    <text x="486" y="214" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#6EE7B7">T:14</text>
+
+    <g transform="translate(26, 278)">
+      <rect x="0" y="0" width="90" height="24" rx="6" fill="#111A2E" stroke="#334155" stroke-width="0.8" />
+      <text x="45" y="16" text-anchor="middle" class="mono" font-size="10" fill="#CBD5E1">TypeScript</text>
+
+      <rect x="98" y="0" width="76" height="24" rx="6" fill="#111A2E" stroke="#334155" stroke-width="0.8" />
+      <text x="136" y="16" text-anchor="middle" class="mono" font-size="10" fill="#CBD5E1">React 19</text>
+
+      <rect x="182" y="0" width="94" height="24" rx="6" fill="#111A2E" stroke="#334155" stroke-width="0.8" />
+      <text x="229" y="16" text-anchor="middle" class="mono" font-size="10" fill="#CBD5E1">WASM C++20</text>
+
+      <rect x="284" y="0" width="102" height="24" rx="6" fill="#111A2E" stroke="#334155" stroke-width="0.8" />
+      <text x="335" y="16" text-anchor="middle" class="mono" font-size="10" fill="#CBD5E1">Canvas / 60fps</text>
+    </g>
+  </g>
+
+  <rect x="2" y="2" width="586" height="320" rx="20" fill="none" stroke="#38BDF8" stroke-opacity="0.42" stroke-width="1.5" />
+</svg>

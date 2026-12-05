@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 304" width="100%" fill="none" role="img" aria-label="Engineering Arsenal &amp; Tech Stack Matrix">
+  <defs>
+    <clipPath id="techClip">
+      <rect x="2" y="2" width="1196" height="300" rx="22" />
+    </clipPath>
+    <linearGradient id="techBg" x1="0" y1="0" x2="1200" y2="304" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#060912" />
+      <stop offset="50%" stop-color="#0B1120" />
+      <stop offset="100%" stop-color="#070A14" />
+    </linearGradient>
+    <linearGradient id="techBorder" x1="0" y1="0" x2="1200" y2="304" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.4" />
+      <stop offset="50%" stop-color="#334155" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.4" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, monospace; }
+  </style>
+
+  <g clip-path="url(#techClip)">
+    <rect x="2" y="2" width="1196" height="300" rx="22" fill="#070B16" />
+    <rect x="2" y="2" width="1196" height="300" fill="url(#techBg)" />
+
+    <!-- Top Strip -->
+    <rect x="2" y="2" width="1196" height="52" fill="#090E1B" />
+    <line x1="2" y1="54" x2="1198" y2="54" stroke="#1E293B" stroke-width="1" />
+    <circle cx="32" cy="28" r="4.5" fill="#22D3EE" />
+    <text x="46" y="32" class="mono" font-size="11" font-weight="700" fill="#E2E8F0" letter-spacing="1.6">ENGINEERING ARSENAL // 4-DOMAIN ARCHITECTURE MATRIX</text>
+    <text x="1168" y="32" text-anchor="end" class="mono" font-size="10.5" fill="#64748B">SYSTEMS · QUANT ML · WEB · INFRA</text>
+
+    <!-- 4 Equal Bento Columns (y=72, h=208, widths=272 each, gaps=16, x=28, 316, 604, 892) -->
+
+    <!-- Quadrant 1: Languages & Algorithms -->
+    <rect x="28" y="72" width="272" height="208" rx="14" fill="#0B1324" stroke="#1E293B" stroke-width="1" />
+    <line x1="46" y1="72" x2="136" y2="72" stroke="#F59E0B" stroke-width="2.2" />
+    <text x="46" y="98" class="mono" font-size="10" font-weight="700" fill="#FBBF24" letter-spacing="1.2">01 // CORE LANGUAGES</text>
+    <text x="46" y="118" class="sans" font-size="14" font-weight="700" fill="#F8FAFC">Systems &amp; Algorithms</text>
+
+    <g transform="translate(46, 134)">
+      <rect x="0" y="0" width="112" height="28" rx="7" fill="#111B30" stroke="#334155" stroke-width="0.8" />
+      <text x="56" y="18" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#FDE68A">Python 3.12</text>
+
+      <rect x="122" y="0" width="114" height="28" rx="7" fill="#111B30" stroke="#334155" stroke-width="0.8" />
+      <text x="179" y="18" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#F8FAFC">C++20 / STL</text>
+
+      <rect x="0" y="38" width="112" height="28" rx="7" fill="#111B30" stroke="#334155" stroke-width="0.8" />
+      <text x="56" y="56" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#7DD3FC">TypeScript</text>
+
+      <rect x="122" y="38" width="114" height="28" rx="7" fill="#111B30" stroke="#334155" stroke-width="0.8" />
+      <text x="179" y="56" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#CBD5E1">JavaScript</text>
+
+      <rect x="0" y="76" width="112" height="28" rx="7" fill="#111B30" stroke="#334155" stroke-width="0.8" />
+      <text x="56" y="94" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#CBD5E1">SQL / SQLite</text>
+
+      <rect x="122" y="76" width="114" height="28" rx="7" fill="#111B30" stroke="#334155" stroke-width="0.8" />
+      <text x="179" y="94" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#CBD5E1">Bash / Zsh</text>
+    </g>
+
+    <!-- Quadrant 2: Quant ML & Signal Processing -->
+    <rect x="316" y="72" width="272" height="208" rx="14" fill="#0B1324" stroke="#1E293B" stroke-width="1" />
+    <line x1="334" y1="72" x2="424" y2="72" stroke="#10B981" stroke-width="2.2" />
+    <text x="334" y="98" class="mono" font-size="10" font-weight="700" fill="#34D399" letter-spacing="1.2">02 // QUANT &amp; NEURAL ML</text>
+    <text x="334" y="118" class="sans" font-size="14" font-weight="700" fill="#F8FAFC">Sequence &amp; Stochastic</text>
+
+    <g transform="translate(334, 134)">
+      <rect x="0" y="0" width="112" height="28" rx="7" fill="#111B30" stroke="#334155" stroke-width="0.8" />
+      <text x="56" y="18" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#6EE7B7">PyTorch</text>
+
+      <rect x="122" y="0" width="114" height="28" rx="7" fill="#111B30" stroke="#334155" stroke-width="0.8" />
+      <text x="179" y="18" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#E9D5FF">Mamba SSM</text>
+
+      <rect x="0" y="38" width="112" height="28" rx="7" fill="#111B30" stroke="#334155" stroke-width="0.8" />
+      <text x="56" y="56" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#F8FAFC">ONNX INT8</text>
+
+      <rect x="122" y="38" width="114" height="28" rx="7" fill="#111B30" stroke="#334155" stroke-width="0.8" />
+      <text x="179" y="56" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#CBD5E1">FinBERT NLP</text>
+
+      <rect x="0" y="76" width="112" height="28" rx="7" fill="#111B30" stroke="#334155" stroke-width="0.8" />
+      <text x="56" y="94" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#CBD5E1">NumPy/SciPy</text>
+
+      <rect x="122" y="76" width="114" height="28" rx="7" fill="#111B30" stroke="#334155" stroke-width="0.8" />
+      <text x="179" y="94" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#CBD5E1">Wavelets DSP</text>
+    </g>
+
+    <!-- Quadrant 3: Modern Web & Interfaces -->
+    <rect x="604" y="72" width="272" height="208" rx="14" fill="#0B1324" stroke="#1E293B" stroke-width="1" />
+    <line x1="622" y1="72" x2="712" y2="72" stroke="#22D3EE" stroke-width="2.2" />
+    <text x="622" y="98" class="mono" font-size="10" font-weight="700" fill="#67E8F9" letter-spacing="1.2">03 // PRODUCT &amp; WEB</text>
+    <text x="622" y="118" class="sans" font-size="14" font-weight="700" fill="#F8FAFC">Full-Stack Interfaces</text>
+
+    <g transform="translate(622, 134)">
+      <rect x="0" y="0" width="112" height="28" rx="7" fill="#111B30" stroke="#334155" stroke-width="0.8" />
+      <text x="56" y="18" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#67E8F9">Next.js</text>
+
+      <rect x="122" y="0" width="114" height="28" rx="7" fill="#111B30" stroke="#334155" stroke-width="0.8" />
+      <text x="179" y="18" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#F8FAFC">React 19</text>
+
+      <rect x="0" y="38" width="112" height="28" rx="7" fill="#111B30" stroke="#334155" stroke-width="0.8" />
+      <text x="56" y="56" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#CBD5E1">Tailwind CSS</text>
+
+      <rect x="122" y="38" width="114" height="28" rx="7" fill="#111B30" stroke="#334155" stroke-width="0.8" />
+      <text x="179" y="56" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#CBD5E1">FastAPI</text>
+
+      <rect x="0" y="76" width="112" height="28" rx="7" fill="#111B30" stroke="#334155" stroke-width="0.8" />
+      <text x="56" y="94" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#CBD5E1">Node.js</text>
+
+      <rect x="122" y="76" width="114" height="28" rx="7" fill="#111B30" stroke="#334155" stroke-width="0.8" />
+      <text x="179" y="94" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#CBD5E1">WebSockets</text>
+    </g>
+
+    <!-- Quadrant 4: Infra, Data & Execution -->
+    <rect x="892" y="72" width="280" height="208" rx="14" fill="#0B1324" stroke="#1E293B" stroke-width="1" />
+    <line x1="910" y1="72" x2="1000" y2="72" stroke="#A855F7" stroke-width="2.2" />
+    <text x="910" y="98" class="mono" font-size="10" font-weight="700" fill="#D8B4FE" letter-spacing="1.2">04 // INFRA &amp; PIPELINES</text>
+    <text x="910" y="118" class="sans" font-size="14" font-weight="700" fill="#F8FAFC">Streaming &amp; Runtime</text>
+
+    <g transform="translate(910, 134)">
+      <rect x="0" y="0" width="116" height="28" rx="7" fill="#111B30" stroke="#334155" stroke-width="0.8" />
+      <text x="58" y="18" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#FCA5A5">Redis Streams</text>
+
+      <rect x="126" y="0" width="118" height="28" rx="7" fill="#111B30" stroke="#334155" stroke-width="0.8" />
+      <text x="185" y="18" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#F8FAFC">AsyncIO / HTTP</text>
+
+      <rect x="0" y="38" width="116" height="28" rx="7" fill="#111B30" stroke="#334155" stroke-width="0.8" />
+      <text x="58" y="56" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#CBD5E1">Docker / Linux</text>
+
+      <rect x="126" y="38" width="118" height="28" rx="7" fill="#111B30" stroke="#334155" stroke-width="0.8" />
+      <text x="185" y="56" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#CBD5E1">GitHub Actions</text>
+
+      <rect x="0" y="76" width="116" height="28" rx="7" fill="#111B30" stroke="#334155" stroke-width="0.8" />
+      <text x="58" y="94" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#CBD5E1">PostgreSQL</text>
+
+      <rect x="126" y="76" width="118" height="28" rx="7" fill="#111B30" stroke="#334155" stroke-width="0.8" />
+      <text x="185" y="94" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#CBD5E1">Git / Profiling</text>
+    </g>
+  </g>
+
+  <rect x="2" y="2" width="1196" height="300" rx="22" stroke="#334155" stroke-opacity="0.42" stroke-width="1.5" />
+</svg>

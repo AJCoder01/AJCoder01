@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 368" width="100%" fill="none" role="img" aria-label="Codeforces Arena — @AyushJCoder">
+  <defs>
+    <clipPath id="cfClip">
+      <rect x="2" y="2" width="586" height="364" rx="20" />
+    </clipPath>
+
+    <linearGradient id="cfBg" x1="0" y1="0" x2="590" y2="368" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#080B14" />
+      <stop offset="60%" stop-color="#0B1222" />
+      <stop offset="100%" stop-color="#080B16" />
+    </linearGradient>
+
+    <radialGradient id="cfCyanGlow" cx="480" cy="60" r="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.16" />
+      <stop offset="60%" stop-color="#818CF8" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#080B14" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="cfBorder" x1="0" y1="0" x2="590" y2="368" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.58" />
+      <stop offset="50%" stop-color="#334155" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.48" />
+    </linearGradient>
+
+    <linearGradient id="cfCurveStroke" x1="44" y1="232" x2="514" y2="159" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399" />
+      <stop offset="50%" stop-color="#22D3EE" />
+      <stop offset="100%" stop-color="#C084FC" />
+    </linearGradient>
+
+    <linearGradient id="cfAreaFill" x1="295" y1="148" x2="295" y2="244" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.0" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Roboto, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace; }
+    @keyframes pulsePeak {
+      0%, 100% { opacity: 0.9; }
+      50% { opacity: 0.25; }
+    }
+    .peak-halo { animation: pulsePeak 2.3s ease-in-out infinite; }
+  </style>
+
+  <g clip-path="url(#cfClip)">
+    <rect x="2" y="2" width="586" height="364" rx="20" fill="#090D18" />
+    <rect x="2" y="2" width="586" height="364" fill="url(#cfBg)" />
+    
+    <!-- Header Bar -->
+    <rect x="2" y="2" width="586" height="64" fill="#0B0F1C" fill-opacity="0.7" />
+    <line x1="2" y1="66" x2="588" y2="66" stroke="#1E293B" stroke-width="1" />
+
+    <!-- Codeforces 3-Bar Emblem -->
+    <rect x="24" y="15" width="38" height="38" rx="11" fill="#22D3EE" fill-opacity="0.12" stroke="#22D3EE" stroke-opacity="0.48" stroke-width="1.2" />
+    <rect x="33" y="31" width="5" height="12" rx="1.5" fill="#FBBF24" />
+    <rect x="40.5" y="23" width="5" height="20" rx="1.5" fill="#38BDF8" />
+    <rect x="48" y="27" width="5" height="16" rx="1.5" fill="#FB7185" />
+
+    <text x="74" y="29" class="mono" font-size="10" font-weight="700" fill="#67E8F9">CODEFORCES CONTEST ARENA</text>
+    <text x="74" y="50" class="sans" font-size="18.5" font-weight="800" fill="#F8FAFC">@AyushJCoder</text>
+
+    <!-- Action Pill -->
+    <rect x="428" y="20" width="138" height="28" rx="14" fill="#0B1928" stroke="#22D3EE" stroke-opacity="0.52" stroke-width="1" />
+    <text x="489" y="38" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#67E8F9">OPEN PROFILE</text>
+    <polyline points="541,30 548,30 548,37" fill="none" stroke="#67E8F9" stroke-opacity="1" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+    <line x1="540" y1="38" x2="548" y2="30" stroke="#67E8F9" stroke-opacity="1" stroke-width="1.7" stroke-linecap="round" />
+
+    <!-- 3 Top KPI Capsules (Zero <tspan>) -->
+    <rect x="24" y="80" width="174" height="46" rx="10" fill="#0D1424" stroke="#1E293B" stroke-width="1" />
+    <text x="38" y="96" class="mono" font-size="9" font-weight="600" fill="#64748B">CURRENT TIER</text>
+    <text x="38" y="116" class="sans" font-size="14.5" font-weight="700" fill="#22D3EE" id="cf-rating">Specialist · 1548</text>
+
+    <rect x="208" y="80" width="174" height="46" rx="10" fill="#0D1424" stroke="#1E293B" stroke-width="1" />
+    <text x="222" y="96" class="mono" font-size="9" font-weight="600" fill="#64748B">PEAK RATING</text>
+    <text x="222" y="116" class="sans" font-size="14.5" font-weight="700" fill="#C084FC" id="cf-max">1,612</text>
+    <text x="368" y="115" text-anchor="end" class="mono" font-size="10" fill="#94A3B8">Max Tier</text>
+
+    <rect x="392" y="80" width="174" height="46" rx="10" fill="#0D1424" stroke="#1E293B" stroke-width="1" />
+    <text x="406" y="96" class="mono" font-size="9" font-weight="600" fill="#64748B">ACCEPTED / RDS</text>
+    <text x="406" y="116" class="sans" font-size="14.5" font-weight="700" fill="#F8FAFC">410 AC</text>
+    <text x="552" y="115" text-anchor="end" class="mono" font-size="10" font-weight="600" fill="#34D399">· Demo</text>
+
+    <!-- Contest Rating Trajectory Graph Box -->
+    <rect x="24" y="136" width="542" height="114" rx="12" fill="#09101E" stroke="#1E293B" stroke-width="1" />
+
+    <line x1="36" y1="158" x2="518" y2="158" stroke="#818CF8" stroke-opacity="0.22" stroke-dasharray="3 4" />
+    <text x="554" y="161" text-anchor="end" class="mono" font-size="9" fill="#818CF8">1600</text>
+
+    <line x1="36" y1="190" x2="518" y2="190" stroke="#22D3EE" stroke-opacity="0.22" stroke-dasharray="3 4" />
+    <text x="554" y="193" text-anchor="end" class="mono" font-size="9" fill="#22D3EE">1400</text>
+
+    <line x1="36" y1="222" x2="518" y2="222" stroke="#34D399" stroke-opacity="0.2" stroke-dasharray="3 4" />
+    <text x="554" y="225" text-anchor="end" class="mono" font-size="9" fill="#34D399">1200</text>
+
+    <!-- Smooth Area + Bezier Trajectory -->
+    <path d="M 44 232 C 82 228, 104 214, 138 216 C 172 218, 198 196, 234 198 C 270 200, 294 178, 332 182 C 370 186, 398 164, 438 154 C 468 147, 492 162, 514 159 L 514 242 L 44 242 Z"
+          fill="url(#cfAreaFill)" />
+    <polyline points="44,232 90,224 138,216 186,205 234,198 283,188 332,182 385,168 438,154 476,156 514,159"
+          fill="none" stroke="#22D3EE" stroke-opacity="0.95" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- Contest Nodes -->
+    <circle cx="44" cy="232" r="3.5" fill="#34D399" />
+    <circle cx="138" cy="216" r="3.5" fill="#34D399" />
+    <circle cx="234" cy="198" r="3.5" fill="#22D3EE" />
+    <circle cx="332" cy="182" r="3.5" fill="#22D3EE" />
+    <circle cx="438" cy="154" r="4.2" fill="#C084FC" />
+    <circle cx="514" cy="159" r="9.5" fill="#22D3EE" fill-opacity="0.28" class="peak-halo" />
+    <circle cx="514" cy="159" r="4.2" fill="#22D3EE" stroke="#F8FAFC" stroke-width="1.2" />
+
+    <line x1="24" y1="264" x2="566" y2="264" stroke="#1E293B" stroke-width="1" />
+
+    <!-- Competitive Specialty Pills -->
+    <rect x="24" y="276" width="128" height="24" rx="7" fill="#11192C" stroke="#334155" stroke-width="0.8" />
+    <text x="88" y="292" text-anchor="middle" class="mono" font-size="10" fill="#CBD5E1">C++20 Fast I/O</text>
+
+    <rect x="160" y="276" width="142" height="24" rx="7" fill="#11192C" stroke="#334155" stroke-width="0.8" />
+    <text x="231" y="292" text-anchor="middle" class="mono" font-size="10" fill="#CBD5E1">SegTree &amp; DSU</text>
+
+    <rect x="310" y="276" width="128" height="24" rx="7" fill="#11192C" stroke="#334155" stroke-width="0.8" />
+    <text x="374" y="292" text-anchor="middle" class="mono" font-size="10" fill="#CBD5E1">Shortest Paths</text>
+
+    <rect x="446" y="276" width="120" height="24" rx="7" fill="#11192C" stroke="#334155" stroke-width="0.8" />
+    <text x="506" y="292" text-anchor="middle" class="mono" font-size="10" fill="#CBD5E1">Bitmasks / NT</text>
+
+    <text x="24" y="327" class="mono" font-size="9.5" font-weight="700" fill="#64748B">SPECTRUM</text>
+    <text x="24" y="342" class="mono" font-size="9.5" fill="#22D3EE">@AyushJCoder</text>
+
+    <g transform="translate(122, 314)">
+      <rect x="0" y="0" width="68" height="30" rx="6" fill="#0E1729" stroke="#1E293B" />
+      <text x="34" y="13" text-anchor="middle" class="mono" font-size="8.5" fill="#94A3B8">800-900</text>
+      <rect x="10" y="20" width="48" height="4" rx="2" fill="#34D399" />
+
+      <rect x="75" y="0" width="68" height="30" rx="6" fill="#0E1729" stroke="#1E293B" />
+      <text x="109" y="13" text-anchor="middle" class="mono" font-size="8.5" fill="#94A3B8">1000-1100</text>
+      <rect x="85" y="20" width="44" height="4" rx="2" fill="#10B981" />
+
+      <rect x="150" y="0" width="68" height="30" rx="6" fill="#0E1729" stroke="#1E293B" />
+      <text x="184" y="13" text-anchor="middle" class="mono" font-size="8.5" fill="#94A3B8">1200-1300</text>
+      <rect x="160" y="20" width="40" height="4" rx="2" fill="#22D3EE" />
+
+      <rect x="225" y="0" width="68" height="30" rx="6" fill="#0E1729" stroke="#1E293B" />
+      <text x="259" y="13" text-anchor="middle" class="mono" font-size="8.5" fill="#94A3B8">1400-1500</text>
+      <rect x="235" y="20" width="34" height="4" rx="2" fill="#38BDF8" />
+
+      <rect x="300" y="0" width="68" height="30" rx="6" fill="#0E1729" stroke="#1E293B" />
+      <text x="334" y="13" text-anchor="middle" class="mono" font-size="8.5" fill="#94A3B8">1600-1700</text>
+      <rect x="310" y="20" width="24" height="4" rx="2" fill="#818CF8" />
+
+      <rect x="375" y="0" width="69" height="30" rx="6" fill="#0E1729" stroke="#1E293B" />
+      <text x="409.5" y="13" text-anchor="middle" class="mono" font-size="8.5" fill="#94A3B8">1800+</text>
+      <rect x="385" y="20" width="15" height="4" rx="2" fill="#C084FC" />
+    </g>
+  </g>
+
+  <rect x="2" y="2" width="586" height="364" rx="20" fill="none" stroke="#22D3EE" stroke-opacity="0.42" stroke-width="1.5" />
+</svg>

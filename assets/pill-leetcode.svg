@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 54" width="100%" fill="none" role="img" aria-label="LeetCode: @AyushJCoder">
+  <defs>
+    <linearGradient id="p2Bg" x1="0" y1="0" x2="290" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#14110B" />
+      <stop offset="100%" stop-color="#19150E" />
+    </linearGradient>
+  </defs>
+  <rect x="1.5" y="1.5" width="287" height="51" rx="14" fill="#14110B" stroke="#FFA116" stroke-opacity="0.52" stroke-width="1.2" />
+  <rect x="12" y="11" width="32" height="32" rx="9" fill="#FFA116" fill-opacity="0.14" stroke="#FFA116" stroke-opacity="0.38" />
+  <polyline points="28,19 20,27 27,35" fill="none" stroke="#F8FAFC" stroke-opacity="0.95" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="27" y1="19" x2="32" y2="23" stroke="#FFA116" stroke-opacity="1" stroke-width="2.3" stroke-linecap="round" />
+  <rect x="26" y="27.5" width="9" height="2.4" rx="1.2" fill="#FFA116" />
+  <text x="54" y="23" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#FBBF24">LEETCODE ARENA</text>
+  <text x="54" y="39" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">@AyushJCoder</text>
+  <polyline points="262,22 270,22 270,30" fill="none" stroke="#FFA116" stroke-opacity="1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="261" y1="31" x2="270" y2="22" stroke="#FFA116" stroke-opacity="1" stroke-width="1.8" stroke-linecap="round" />
+</svg>

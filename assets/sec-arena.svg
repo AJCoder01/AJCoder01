@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 52" width="100%" fill="none" role="img" aria-label="01 — Competitive Programming and Algorithmic Arena">
+  <rect x="2" y="4" width="1196" height="44" rx="13" fill="#080D1A" stroke="#1E293B" stroke-width="1.2" />
+  <rect x="14" y="13" width="60" height="26" rx="8" fill="#1C1508" stroke="#F59E0B" stroke-opacity="0.5" stroke-width="1" />
+  <text x="44" y="30" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, monospace" font-size="11" font-weight="700" fill="#FBBF24">01 //</text>
+  <text x="90" y="32" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, sans-serif" font-size="17" font-weight="800" fill="#F8FAFC">Competitive Programming &amp; Algorithmic Arena</text>
+  <line x1="518" y1="26" x2="906" y2="26" stroke="#1E293B" stroke-width="1" stroke-dasharray="4 5" />
+  <text x="1180" y="30" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, monospace" font-size="10.5" font-weight="600" fill="#FBBF24">CLICK CARDS TO OPEN @AYUSHJCODER</text>
+</svg>

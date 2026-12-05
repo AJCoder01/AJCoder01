@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 54" width="100%" fill="none" role="img" aria-label="GitHub Repositories: @AJCoder01">
+  <defs>
+    <linearGradient id="p4Bg" x1="0" y1="0" x2="290" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0E1022" />
+      <stop offset="100%" stop-color="#13162D" />
+    </linearGradient>
+  </defs>
+  <rect x="1.5" y="1.5" width="287" height="51" rx="14" fill="#0E1022" stroke="#A855F7" stroke-opacity="0.5" stroke-width="1.2" />
+  <rect x="12" y="11" width="32" height="32" rx="9" fill="#A855F7" fill-opacity="0.14" stroke="#A855F7" stroke-opacity="0.38" />
+  <circle cx="28" cy="27" r="7" fill="none" stroke="#C084FC" stroke-opacity="1" stroke-width="2" />
+  <circle cx="28" cy="27" r="2.5" fill="#E9D5FF" />
+  <text x="54" y="23" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#D8B4FE">GITHUB INDEX</text>
+  <text x="54" y="39" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">@AJCoder01</text>
+  <polyline points="262,22 270,22 270,30" fill="none" stroke="#C084FC" stroke-opacity="1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="261" y1="31" x2="270" y2="22" stroke="#C084FC" stroke-opacity="1" stroke-width="1.8" stroke-linecap="round" />
+</svg>
