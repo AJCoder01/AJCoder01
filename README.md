@@ -1,50 +1,85 @@
-<!-- Header Wave -->
+<!-- Hero Banner (hosted directly in this repo) -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:58A6FF&height=180&section=header&text=AJCoder01&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Competitive%20Programmer%20%7C%20Builder&descAlignY=62&descSize=17" width="100%" alt="AJCoder01 Header" />
+  <img src="./banner.svg" width="100%" alt="AJCoder01 Banner" />
 </p>
 
-<!-- Profile Links -->
+<!-- Clean Profile Links (No Contest Details) -->
 <p align="center">
   <a href="https://leetcode.com/u/AyushJCoder/" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-AyushJCoder-0D1117?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode - AyushJCoder" />
+    <img src="https://img.shields.io/badge/LeetCode-AyushJCoder-0F172A?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode" />
   </a>
+  &nbsp;
   <a href="https://codeforces.com/profile/AyushJCoder" target="_blank">
-    <img src="https://img.shields.io/badge/Codeforces-AyushJCoder-0D1117?style=for-the-badge&logo=codeforces&logoColor=1F8ACB" alt="Codeforces - AyushJCoder" />
+    <img src="https://img.shields.io/badge/Codeforces-AyushJCoder-0F172A?style=for-the-badge&logo=codeforces&logoColor=38BDF8" alt="Codeforces" />
   </a>
+  &nbsp;
   <a href="https://github.com/AJCoder01" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-AJCoder01-0D1117?style=for-the-badge&logo=github&logoColor=ffffff" alt="GitHub - AJCoder01" />
+    <img src="https://img.shields.io/badge/GitHub-AJCoder01-0F172A?style=for-the-badge&logo=github&logoColor=F8FAFC" alt="GitHub" />
   </a>
 </p>
 
 <br />
 
-<!-- Competitive Programming Stats -->
-<h3 align="center">Competitive Programming</h3>
-
 <p align="center">
-  <a href="https://leetcode.com/u/AyushJCoder/" target="_blank">
-    <img height="175" src="https://leetcard.jacoblin.cool/AyushJCoder?theme=dark&font=JetBrains%20Mono" alt="LeetCode Stats for AyushJCoder" />
-  </a>
-  &nbsp;
-  <a href="https://codeforces.com/profile/AyushJCoder" target="_blank">
-    <img height="175" src="https://codeforces-readme-stats.vercel.app/api/card?username=AyushJCoder&theme=tokyonight&disable_animations=false&show_icons=true&force_username=true" alt="Codeforces Stats for AyushJCoder" />
-  </a>
+  <sub>Focused on writing clean code, sharpening problem-solving skills, and building practical software.</sub>
 </p>
+
+---
+
+### Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>01 · Algorithm Visualizer &nbsp;<sub><code>IN PROGRESS</code></sub></h4>
+      <p>Interactive visualizer for graph traversals, shortest-path algorithms, and dynamic programming states.</p>
+      <p>
+        <code>TypeScript</code> <code>React</code> <code>Algorithms</code>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>02 · Dev CLI Toolkit &nbsp;<sub><code>DEMO</code></sub></h4>
+      <p>Lightweight command-line utility for automating repetitive local workflows and project scaffolding.</p>
+      <p>
+        <code>Python</code> <code>CLI</code> <code>Automation</code>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>03 · Full-Stack Web App &nbsp;<sub><code>BUILDING</code></sub></h4>
+      <p>Modern web application with clean UI, authentication, and real-time data synchronization.</p>
+      <p>
+        <code>Next.js</code> <code>Node.js</code> <code>PostgreSQL</code>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>04 · Core Systems Project &nbsp;<sub><code>PLANNED</code></sub></h4>
+      <p>High-performance backend service built with a focus on low latency, clean architecture, and testing.</p>
+      <p>
+        <code>C++</code> <code>REST API</code> <code>Systems</code>
+      </p>
+    </td>
+  </tr>
+</table>
 
 <br />
 
-<!-- GitHub Activity -->
-<h3 align="center">GitHub Activity</h3>
+### Tech Stack
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AJCoder01&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats for AJCoder01" />
-  &nbsp;
-  <img height="165" src="https://streak-stats.demolab.com/?user=AJCoder01&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak for AJCoder01" />
+<p>
+  <img src="https://img.shields.io/badge/C%2B%2B-0F172A?style=flat-square&logo=cplusplus&logoColor=38BDF8" alt="C++" />
+  <img src="https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=FACC15" alt="Python" />
+  <img src="https://img.shields.io/badge/JavaScript-0F172A?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-0F172A?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Node.js-0F172A?style=flat-square&logo=nodedotjs&logoColor=4ADE80" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Git-0F172A?style=flat-square&logo=git&logoColor=F97316" alt="Git" />
+  <img src="https://img.shields.io/badge/Linux-0F172A?style=flat-square&logo=linux&logoColor=E2E8F0" alt="Linux" />
 </p>
 
-<br />
+---
 
-<!-- Footer Wave -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:58A6FF&height=90&section=footer" width="100%" alt="Footer Wave" />
+  <sub>AJCoder01 · Demo project cards above will be updated as live builds ship.</sub>
 </p>
