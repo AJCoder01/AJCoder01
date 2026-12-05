@@ -1,0 +1,197 @@
+<svg width="900" height="330" viewBox="0 0 900 330" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B0B11" />
+      <stop offset="100%" stop-color="#060609" />
+    </linearGradient>
+
+    <radialGradient id="cardGlow1" cx="0.85" cy="0.1" r="0.75">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#060609" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="cardGlow2" cx="0.9" cy="0.15" r="0.75">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#060609" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="cardGlow3" cx="0.9" cy="0.15" r="0.75">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#060609" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="rimHighlight" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="pathGrad" x1="48" y1="224" x2="386" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE" />
+      <stop offset="100%" stop-color="#A78BFA" />
+    </linearGradient>
+
+    <clipPath id="clip1"><rect x="1" y="1" width="440" height="328" rx="18" /></clipPath>
+    <clipPath id="clip2"><rect x="459" y="1" width="440" height="156" rx="18" /></clipPath>
+    <clipPath id="clip3"><rect x="459" y="173" width="440" height="156" rx="18" /></clipPath>
+  </defs>
+
+  <style>
+    .eyebrow {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 10px;
+      font-weight: 600;
+      fill: #71717A;
+      letter-spacing: 1.4px;
+    }
+    .h2 {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, Helvetica, Arial, sans-serif;
+      font-size: 24px;
+      font-weight: 700;
+      fill: #FAFAFA;
+      letter-spacing: -0.5px;
+    }
+    .h3 {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, Helvetica, Arial, sans-serif;
+      font-size: 20px;
+      font-weight: 700;
+      fill: #FAFAFA;
+      letter-spacing: -0.4px;
+    }
+    .desc {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, Helvetica, Arial, sans-serif;
+      font-size: 13px;
+      fill: #94A3B8;
+    }
+    .chip {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 10.5px;
+      fill: #A1A1AA;
+    }
+    .badge {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 9.5px;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+  </style>
+
+  
+  <g clip-path="url(#clip1)">
+    <rect x="1" y="1" width="440" height="328" rx="18" fill="url(#cardBg)" />
+    <rect x="1" y="1" width="440" height="328" rx="18" fill="url(#cardGlow1)" />
+    <line x1="60" y1="1.5" x2="380" y2="1.5" stroke="url(#rimHighlight)" stroke-width="1" />
+
+    <text x="28" y="34" class="eyebrow">01 // FEATURED</text>
+    <rect x="312" y="19" width="100" height="22" rx="11" fill="#0B2228" stroke="#164E63" stroke-width="1" />
+    <circle cx="326" cy="30" r="2.8" fill="#22D3EE">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite" />
+    </circle>
+    <text x="336" y="33.5" class="badge" fill="#67E8F9">BUILDING</text>
+
+    <text x="28" y="80" class="h2">PulseGraph</text>
+    <text x="28" y="106" class="desc">Interactive graph &amp; pathfinding visualizer with</text>
+    <text x="28" y="125" class="desc">step-by-step algorithm tracing. (Demo)</text>
+
+    
+    <rect x="28" y="148" width="384" height="114" rx="12" fill="#09090F" stroke="#191924" stroke-width="1" />
+    
+    <line x1="28" y1="186" x2="412" y2="186" stroke="#FFFFFF" stroke-opacity="0.03" />
+    <line x1="28" y1="224" x2="412" y2="224" stroke="#FFFFFF" stroke-opacity="0.03" />
+    <line x1="124" y1="148" x2="124" y2="262" stroke="#FFFFFF" stroke-opacity="0.03" />
+    <line x1="220" y1="148" x2="220" y2="262" stroke="#FFFFFF" stroke-opacity="0.03" />
+    <line x1="316" y1="148" x2="316" y2="262" stroke="#FFFFFF" stroke-opacity="0.03" />
+
+    
+    <path d="M 62 224 L 136 176 L 222 232 L 308 174 L 378 214" stroke="#222230" stroke-width="1.2" fill="none" />
+    <path d="M 136 176 L 222 174 L 308 174" stroke="#222230" stroke-width="1.2" fill="none" />
+    <path d="M 62 224 L 154 236 L 222 232" stroke="#222230" stroke-width="1.2" fill="none" />
+
+    
+    <path d="M 62 224 L 136 176 L 222 174 L 308 174 L 378 214" stroke="url(#pathGrad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="110 300" fill="none">
+      <animate attributeName="stroke-dashoffset" from="410" to="0" dur="3.6s" repeatCount="indefinite" />
+    </path>
+
+    
+    <circle cx="62" cy="224" r="4.5" fill="#22D3EE" />
+    <circle cx="136" cy="176" r="4" fill="#38BDF8" />
+    <circle cx="154" cy="236" r="3.2" fill="#3F3F46" />
+    <circle cx="222" cy="174" r="4" fill="#818CF8" />
+    <circle cx="222" cy="232" r="3.2" fill="#3F3F46" />
+    <circle cx="308" cy="174" r="4" fill="#A78BFA" />
+    <circle cx="378" cy="214" r="9" fill="#A78BFA" fill-opacity="0.22">
+      <animate attributeName="r" values="6;11;6" dur="2.2s" repeatCount="indefinite" />
+      <animate attributeName="fill-opacity" values="0.35;0.05;0.35" dur="2.2s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="378" cy="214" r="4.5" fill="#E9D5FF" />
+
+    
+    <rect x="28" y="282" width="84" height="24" rx="7" fill="#101018" stroke="#22222E" />
+    <text x="70" y="297.5" text-anchor="middle" class="chip">TypeScript</text>
+
+    <rect x="120" y="282" width="58" height="24" rx="7" fill="#101018" stroke="#22222E" />
+    <text x="149" y="297.5" text-anchor="middle" class="chip">React</text>
+
+    <rect x="186" y="282" width="84" height="24" rx="7" fill="#101018" stroke="#22222E" />
+    <text x="228" y="297.5" text-anchor="middle" class="chip">Algorithms</text>
+  </g>
+  <rect x="1" y="1" width="440" height="328" rx="18" stroke="#1D1D28" stroke-width="1" />
+
+  
+  <g clip-path="url(#clip2)">
+    <rect x="459" y="1" width="440" height="156" rx="18" fill="url(#cardBg)" />
+    <rect x="459" y="1" width="440" height="156" rx="18" fill="url(#cardGlow2)" />
+    <line x1="518" y1="1.5" x2="840" y2="1.5" stroke="url(#rimHighlight)" stroke-width="1" />
+
+    <text x="487" y="34" class="eyebrow">02 // AUTOMATION</text>
+    <rect x="803" y="19" width="68" height="22" rx="11" fill="#18132B" stroke="#3B2D66" stroke-width="1" />
+    <text x="837" y="33.5" text-anchor="middle" class="badge" fill="#C4B5FD">DEMO</text>
+
+    <text x="487" y="72" class="h3">TermFlow CLI</text>
+    <text x="487" y="96" class="desc">Fast developer workflow &amp; scaffolding toolkit.</text>
+
+    <rect x="487" y="114" width="62" height="24" rx="7" fill="#101018" stroke="#22222E" />
+    <text x="518" y="129.5" text-anchor="middle" class="chip">Python</text>
+
+    <rect x="557" y="114" width="44" height="24" rx="7" fill="#101018" stroke="#22222E" />
+    <text x="579" y="129.5" text-anchor="middle" class="chip">CLI</text>
+
+    <rect x="609" y="114" width="66" height="24" rx="7" fill="#101018" stroke="#22222E" />
+    <text x="642" y="129.5" text-anchor="middle" class="chip">Tooling</text>
+
+    <text x="871" y="129.5" text-anchor="end" class="chip" fill="#22D3EE">&gt;_ ready
+      <animate attributeName="opacity" values="1;0.35;1" dur="1.6s" repeatCount="indefinite" />
+    </text>
+  </g>
+  <rect x="459" y="1" width="440" height="156" rx="18" stroke="#1D1D28" stroke-width="1" />
+
+  
+  <g clip-path="url(#clip3)">
+    <rect x="459" y="173" width="440" height="156" rx="18" fill="url(#cardBg)" />
+    <rect x="459" y="173" width="440" height="156" rx="18" fill="url(#cardGlow3)" />
+    <line x1="518" y1="173.5" x2="840" y2="173.5" stroke="url(#rimHighlight)" stroke-width="1" />
+
+    <text x="487" y="206" class="eyebrow">03 // SYSTEMS</text>
+    <rect x="783" y="191" width="88" height="22" rx="11" fill="#14141B" stroke="#272732" stroke-width="1" />
+    <text x="827" y="205.5" text-anchor="middle" class="badge" fill="#A1A1AA">UPCOMING</text>
+
+    <text x="487" y="244" class="h3">Kinetix Core</text>
+    <text x="487" y="268" class="desc">Low-latency backend engine designed for scale.</text>
+
+    <rect x="487" y="286" width="48" height="24" rx="7" fill="#101018" stroke="#22222E" />
+    <text x="511" y="301.5" text-anchor="middle" class="chip">C++</text>
+
+    <rect x="543" y="286" width="68" height="24" rx="7" fill="#101018" stroke="#22222E" />
+    <text x="577" y="301.5" text-anchor="middle" class="chip">Systems</text>
+
+    <rect x="619" y="286" width="44" height="24" rx="7" fill="#101018" stroke="#22222E" />
+    <text x="641" y="301.5" text-anchor="middle" class="chip">API</text>
+
+    
+    <polyline points="782,304 798,302 810,292 824,300 838,288 852,296 870,289" stroke="#272736" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <polyline points="782,304 798,302 810,292 824,300 838,288 852,296 870,289" stroke="#A78BFA" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="32 90">
+      <animate attributeName="stroke-dashoffset" from="122" to="0" dur="2.8s" repeatCount="indefinite" />
+    </polyline>
+  </g>
+  <rect x="459" y="173" width="440" height="156" rx="18" stroke="#1D1D28" stroke-width="1" />
+</svg>
