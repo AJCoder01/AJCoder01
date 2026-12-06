@@ -88,9 +88,9 @@
       <!-- Hard Arc (+198deg to +254deg) -->
       <path d="M -53.3 -17.3 A 56 56 0 0 1 -15.4 -53.8" fill="none" stroke="#F43F5E" stroke-opacity="0.98" stroke-width="10" stroke-linecap="round" class="ring-glow" />
 
-      <text x="0" y="-2" text-anchor="middle" class="sans" font-size="27" font-weight="800" fill="#F8FAFC" id="lc-total">324</text>
+      <text x="0" y="-2" text-anchor="middle" class="sans" font-size="27" font-weight="800" fill="#F8FAFC" id="lc-total">300</text>
       <text x="0" y="15" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#FBBF24">SOLVED</text>
-      <text x="0" y="29" text-anchor="middle" class="mono" font-size="8.5" fill="#64748B">DEMO · SYNC</text>
+      <text x="0" y="29" text-anchor="middle" class="mono" font-size="8.5" fill="#64748B">LIVE SYNCED</text>
     </g>
 
     <!-- RIGHT: Difficulty Progress Bars -->

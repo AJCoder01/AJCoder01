@@ -70,7 +70,7 @@
     <!-- 3 Top KPI Capsules (Zero <tspan>) -->
     <rect x="24" y="80" width="174" height="46" rx="10" fill="#0D1424" stroke="#1E293B" stroke-width="1" />
     <text x="38" y="96" class="mono" font-size="9" font-weight="600" fill="#64748B">CURRENT TIER</text>
-    <text x="38" y="116" class="sans" font-size="14.5" font-weight="700" fill="#22D3EE" id="cf-rating">Specialist · 1548</text>
+    <text x="38" y="116" class="sans" font-size="14.5" font-weight="700" fill="#22D3EE" id="cf-rating">Pupil · 1226</text>
 
     <rect x="208" y="80" width="174" height="46" rx="10" fill="#0D1424" stroke="#1E293B" stroke-width="1" />
     <text x="222" y="96" class="mono" font-size="9" font-weight="600" fill="#64748B">PEAK RATING</text>
@@ -80,7 +80,7 @@
     <rect x="392" y="80" width="174" height="46" rx="10" fill="#0D1424" stroke="#1E293B" stroke-width="1" />
     <text x="406" y="96" class="mono" font-size="9" font-weight="600" fill="#64748B">ACCEPTED / RDS</text>
     <text x="406" y="116" class="sans" font-size="14.5" font-weight="700" fill="#F8FAFC">410 AC</text>
-    <text x="552" y="115" text-anchor="end" class="mono" font-size="10" font-weight="600" fill="#34D399">· Demo</text>
+    <text x="552" y="115" text-anchor="end" class="mono" font-size="10" font-weight="600" fill="#34D399">· Live</text>
 
     <!-- Contest Rating Trajectory Graph Box -->
     <rect x="24" y="136" width="542" height="114" rx="12" fill="#09101E" stroke="#1E293B" stroke-width="1" />
